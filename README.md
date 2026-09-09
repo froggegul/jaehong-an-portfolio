@@ -46,8 +46,14 @@ content/works.js
 
 ## Structure
 
-- `index.html` — main portfolio site
+- `index.html` — main portfolio markup
+- `styles.css`, `references.css` — responsive layout and research links
+- `script.js`, `scripts/` — page state, translations, gallery and common media player
 - `content/works.js` — portfolio work manifest
 - `media/` — video and BGM assets
 - `assets/posters/` — poster images
 - `tools/add-work.mjs` — local helper for adding works
+
+## Interaction
+
+The page scrolls natively. Every work opens the same viewer and starts paused; mute and volume are independent of playback. Background music is opt-in. `DESIGN.md` records the shared interaction rules. No build step is required.
